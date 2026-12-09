@@ -12,7 +12,7 @@ import Students from './components/Students'
 import Settings from './components/Settings'
 import Crash from './pages/Crash'
 import Register from './pages/Register'
-import AIIntegration from './pages/AiIntegration'
+import AIIntegration from './pages/AIIntegration'
 const App = () => {
   return (
     <div className="flex min-h-screen flex-col">
