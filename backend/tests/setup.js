@@ -3,8 +3,14 @@ import mongoose from "mongoose";
 
 //connect to test database
 export const connectTestDB= async()=>{
-    await mongoose.connect("mongodb://localhost:27017/student");
+    const mongoURL= process.env.MONGO_URL;
+    if(!mongoURL){
+        throw new Error("MONGO_URL is missing");
+    }
 
+    await mongoose.connect(mongoURL,{
+        serverSelectionTimeoutMS: 10000
+    });
     console.log("Test database connected");
 };
 
