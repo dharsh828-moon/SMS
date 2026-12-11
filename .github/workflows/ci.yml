@@ -9,8 +9,7 @@ on:
         - main 
 
 jobs:
-    #1 . Frontend build 
-    frontend-build:
+  frontend-build :
        name : Frontend Build
        runs-on: ubuntu_latest
 
